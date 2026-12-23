@@ -12,7 +12,7 @@ _styles: >
   .post article th { text-align: left; border-bottom-width: 2px; }
   @media (max-width: 640px) {
     .post article table { font-size: 0.82rem; }
-    .post article th, .post article td { padding: 0.45rem 0.35rem; overflow-wrap: anywhere; }
+    .post article th, .post article td { padding: 0.45rem 0.3rem; overflow-wrap: break-word; }
   }
 ---
 
